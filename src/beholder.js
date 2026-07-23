@@ -141,8 +141,7 @@ const processBrain = async (memoryKey, cb) => {
     }
 }
 
-// TODO: find a better name
-const getAntiRecurrenceState = conditions => {
+const buildTransitionGuardConditions = conditions => {
     const conds = conditions.trim().split(' && ')
 
     const invertedConds = conds.map(cond => {
